@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Downloads oficiais do Remote Terminal para Windows 11 e Linux.">
+  <title>Remote Terminal — Downloads oficiais</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0a1018;--panel:#121c28;--line:#263649;--muted:#a8b8ca;--text:#edf4fb;--blue:#65b6ff;--green:#75e0b0}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 0,#172b42 0,transparent 40%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+    main{width:min(100% - 36px,1040px);margin:0 auto;padding:32px 0 72px}a{color:var(--blue)}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:8px 0 22px}.brand{font-weight:750;letter-spacing:.02em}.tag{color:var(--green);font-size:.85rem}
+    .hero{padding:74px 0 48px}.eyebrow{color:var(--green);font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem}h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.02;letter-spacing:-.055em;margin:14px 0 20px;max-width:780px}p{color:var(--muted)}.hero p{font-size:1.12rem;max-width:650px}
+    .release{display:inline-flex;gap:10px;align-items:center;border:1px solid #35664f;border-radius:999px;padding:7px 13px;color:var(--green);font-size:.9rem;margin-top:12px}
+    h2{font-size:1.55rem;letter-spacing:-.02em;margin:0 0 8px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:22px 0 42px}.card{background:linear-gradient(145deg,#142131,var(--panel));border:1px solid var(--line);border-radius:18px;padding:24px}.card p{min-height:52px}.button{display:inline-block;text-decoration:none;background:var(--blue);color:#07121d;font-weight:750;border-radius:10px;padding:12px 16px;margin-top:8px}.button:hover{filter:brightness(1.08)}.meta{font-size:.9rem;margin-top:14px}.meta a{margin-right:12px}
+    .note{border-left:3px solid var(--blue);padding:2px 0 2px 16px;margin:32px 0 44px}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}.steps article{border-top:1px solid var(--line);padding-top:14px}.steps p{margin:6px 0}
+    footer{border-top:1px solid var(--line);margin-top:56px;padding-top:20px;font-size:.9rem;color:var(--muted)}footer a{margin-right:18px}
+    @media(max-width:560px){main{width:min(100% - 28px,1040px)}.hero{padding-top:52px}header{align-items:flex-start;gap:12px;flex-direction:column}}
+  </style>
+</head>
+<body>
+<main>
+  <header><div class="brand">REMOTE TERMINAL</div><div class="tag">Downloads oficiais · Windows 11 e Linux</div></header>
+  <section class="hero">
+    <div class="eyebrow">Acesso remoto sob seu controle</div>
+    <h1>Seu terminal.<br>Do seu jeito.</h1>
+    <p>Instale o agente oficial para conectar dispositivos Windows e Linux ao Remote Terminal. Os pacotes publicados incluem assinatura e checksums para conferência.</p>
+    <div class="release">Versão estável <strong>0.4.34</strong></div>
+  </section>
+  <section aria-labelledby="downloads">
+    <h2 id="downloads">Escolha seu sistema</h2>
+    <p>Pacotes x64 da release pública atual.</p>
+    <div class="grid">
+      <article class="card">
+        <h2>Windows 11</h2><p>Agente para Windows x64. Baixe e siga as instruções incluídas no pacote.</p>
+        <a class="button" href="https://github.com/Camyro/remote-terminal-downloads/releases/download/v0.4.34/remote-terminal-agent-windows-x64-v0.4.34.zip">Baixar para Windows</a>
+        <div class="meta"><a href="https://github.com/Camyro/remote-terminal-downloads/releases/tag/v0.4.34">Notas da versao</a></div>
+      </article>
+      <article class="card">
+        <h2>Linux</h2><p>Agente para Linux x64. O pacote contem os arquivos do agente e as instrucoes de instalacao.</p>
+        <a class="button" href="https://github.com/Camyro/remote-terminal-downloads/releases/download/v0.4.34/remote-terminal-agent-linux-x64-v0.4.34.zip">Baixar para Linux</a>
+        <div class="meta"><a href="https://github.com/Camyro/remote-terminal-downloads/releases/tag/v0.4.34">Notas da versao</a></div>
+      </article>
+    </div>
+  </section>
+  <section class="note">
+    <strong>Confira os arquivos antes de instalar.</strong>
+    <p>Na pagina da release, verifique <code>manifest.json</code>, <code>manifest.sig</code> e <code>SHA256SUMS.txt</code>. Use somente pacotes baixados da release oficial.</p>
+  </section>
+  <section aria-labelledby="setup">
+    <h2 id="setup">Antes de conectar</h2>
+    <div class="steps">
+      <article><strong>1. Escolha o modo</strong><p>A configuracao local pode ser usada sem login. A conexao ao servidor requer uma conta autorizada e convite.</p></article>
+      <article><strong>2. Revise as permissoes</strong><p>Selecione o nivel de acesso no aplicativo. Restrinja comandos e caminhos ao que for necessario.</p></article>
+      <article><strong>3. Consulte a release</strong><p>Leia as notas e confirme checksums e assinatura antes de atualizar.</p></article>
+    </div>
+  </section>
+  <footer><a href="https://github.com/Camyro/remote-terminal">Codigo-fonte</a><a href="https://github.com/Camyro/remote-terminal-downloads/releases">Todas as releases</a><span>Remote Terminal</span></footer>
+</main>
+</body>
+</html>
